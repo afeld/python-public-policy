@@ -6,7 +6,7 @@
 1. If necessary, [upload the data](../assignments/open_ended.md#storing-data).
 1. Load the data into a DataFrame.
 1. Inspect the data a bit.
-1. Come up with a question that the data is capable of answering and _isn't trivial to answer_.
+1. Come up with a question that the data is capable of answering and _isn't [trivial](../final_project.md#analysis-requirements) to answer_.
    - If you aren't sure, ask.
 1. Come up with a hypothesis (a guess of the answer to the question).
 1. Submit the proposal to [the `Final Project proposal` thread on Ed](https://edstem.org/us/courses/89677/discussion/7659126), using the format below.
