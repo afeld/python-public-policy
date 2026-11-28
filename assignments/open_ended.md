@@ -53,6 +53,7 @@ There are countless places to get data. Below are some examples.
 - [ICPSR](https://www.icpsr.umich.edu/sites/icpsr/home)
 - [SciOp](https://sciop.net/)
 - [Source Cooperative](https://source.coop/products)
+- [Indeed](https://data.indeed.com/)
 
 ### Secondary sources
 
