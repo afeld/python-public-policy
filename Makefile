@@ -1,9 +1,3 @@
-lab:
-	uv run jupyter lab
-
-notebook:
-	uv run jupyter notebook
-
 linkcheck:
 	ruby ./extras/scripts/broken_links.rb
 
