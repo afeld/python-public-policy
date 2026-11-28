@@ -68,6 +68,7 @@ There are countless places to get data. Below are some examples.
 - [Catalyst Cooperative](https://catalyst.coop/)
 - [Data Commons](https://datacommons.org/data)
 - [DataHub](https://datahub.io/collections)
+- [Economic Policy Institute](https://data.epi.org/)
 - [Gapminder](https://www.gapminder.org/data/)
 - [GivingTuesday Data Commons](https://data.givingtuesday.org/datasets/)
 - [Google Dataset Search](https://datasetsearch.research.google.com/)
