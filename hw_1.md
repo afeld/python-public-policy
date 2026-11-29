@@ -31,6 +31,12 @@ You'll do the following in a notebook. Make it [read like a blog post](assignmen
       - The mode
    1. Do a `groupby()` with an [aggregation](https://pandas.pydata.org/docs/user_guide/groupby.html#aggregation).
 1. Do the same thing, but with pure Python (without pandas).
+
+   <details>
+   <summary><strong>Hint</strong></summary>
+   You'll want to store things in lists/dictionaries.
+   </details>
+
 1. Write a conclusion, covering both:
    - The takeaways of the analysis
    - Reflecting on the process
