@@ -43,6 +43,7 @@ There are countless places to get data. Below are some examples.
   - [HealthData.gov](https://healthdata.gov/)
 - [United Nations](https://data.un.org/)
 - [World Bank](https://data.worldbank.org/)
+  - [The World by Income and Region](https://datatopics.worldbank.org/world-development-indicators/the-world-by-income-and-region.html)
 - [World Health Organization (WHO)](https://www.who.int/data)
 - [The Humanitarian Data Exchange](https://data.humdata.org/)
 - [Economic Policy Institute](https://www.epi.org/data/)
