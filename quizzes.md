@@ -28,6 +28,7 @@ If both of those are the case, you will likely do well on the quizzes without ad
   - This is being used to prevent access to other tabs/apps.
   - While the tool _can_ be used to collect location, video, etc., this is disabled.
   - You only need this during the quizzes; it can be uninstalled outside of that time.
+  - If there are technical difficulties, a paper quiz will be provided.
 
 ## Topics
 
