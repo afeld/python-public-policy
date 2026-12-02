@@ -20,7 +20,7 @@ The goal of the Final Project is to **prove or disprove a hypothesis using skill
 
 In addition to the applicable [general assignment requirements](syllabus.md#assignment-scoring), your submission should:
 
-<!-- make sure edits here are reflected in extras/scripts/final_project_check.py -->
+% make sure edits here are reflected in extras/scripts/final_project_check.py
 
 - [**Read like a blog post**](assignments/open_ended.md#read-like-a-blog-post), and do the following - 35 points
   - Re-state the [question, hypothesis, and data source(s) with link(s)](final_project/proposal.md#format)

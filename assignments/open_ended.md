@@ -84,7 +84,7 @@ There are countless places to get data. Below are some examples.
 
 For starters, see the [Final Project examples from past semesters](../final_project/examples.md).
 
-Probably not realistic to make visualizations that are as fancy as these ones made by professionals, but they may give you ideas. Some also include links/downloads of the source data.
+Probably not realistic to make visualizations that are as fancy as these, but they may give you ideas. Some also include links/downloads of the source data.
 
 - [FiveThirtyEight Interactives](https://projects.fivethirtyeight.com/)
 - [The Guardian Visual Journalism](https://www.theguardian.com/interactive)
@@ -98,7 +98,7 @@ Probably not realistic to make visualizations that are as fancy as these ones ma
 
 ## Storing data
 
-<!-- https://github.com/googlecolab/colabtools/issues/5663 -->
+% https://github.com/googlecolab/colabtools/issues/5663
 
 To work with uploaded files in Google Colab, you have [a lot of options](https://colab.research.google.com/notebooks/io.ipynb). A few recommended options:
 
