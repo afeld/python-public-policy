@@ -114,17 +114,9 @@ Everything above, plus:
   - Chart hygiene
 - Time series
   - Resampling
-  <!-- - APIs, conceptually -->
 
 #### Example questions
 
 - What is resampling used for? Include an example.
 - What's a choropleth map? Try explaining to someone who's never seen one before.
-<!-- - Why would you use an API?
-- Suppose you have this JSON stored in a `candidates` variable. Write code to retrieve the name.
-
-  ```json
-  {
-    "results": [{ "name": "Jimmy McMillan", "first_file_date": "2010-01-01" }]
-  }
-  ``` -->
+- When might you store a numeric-looking value as a string rather than an `int`? What information could be lost if you store it as an `int`?
