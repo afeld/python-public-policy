@@ -66,17 +66,17 @@ By the end of the course, students will know:
 
 ## Schedule
 
-| Date | Lecture                                | Homework due                                               | [Late deadline](#assignment-scoring)                       |
-| ---- | -------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- |
-| 1/20 | {doc}`lecture_0`                       | none                                                       |                                                            |
+| Date | Lecture                           | Homework due                                               | [Late deadline](#assignment-scoring)                       |
+| ---- | --------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- |
+| 1/20 | {doc}`lecture_0`                  | none                                                       |                                                            |
 | 1/27 | [Quiz 0][q0] and {doc}`lecture_1` | [Homework 0][hw0]                                          |                                                            |
-| 2/3  | {doc}`lecture_2`                       | [Homework 1][hw1]                                          | [Homework 0][hw0]                                          |
+| 2/3  | {doc}`lecture_2`                  | [Homework 1][hw1]                                          | [Homework 0][hw0]                                          |
 | 2/10 | [Quiz 1][q1] and {doc}`lecture_3` | [Homework 2][hw2]                                          | [Homework 1][hw1]                                          |
-| 2/17 | {doc}`lecture_4`                       | [Homework 3][hw3] and [Final Project proposal][final_prop] | [Homework 2][hw2]                                          |
+| 2/17 | {doc}`lecture_4`                  | [Homework 3][hw3] and [Final Project proposal][final_prop] | [Homework 2][hw2]                                          |
 | 2/24 | [Quiz 2][q2] and {doc}`lecture_5` | [Homework 4][hw4]                                          | [Homework 3][hw3] and [Final Project proposal][final_prop] |
-| 3/3  | {doc}`lecture_6`                       | [Final Project][final]                                     | [Homework 4][hw4]                                          |
-| 3/6  | none                                   | none                                                       | [Final Project][final]                                     |
-| 3/10 | none                                   | [Final Project peer grading][final-peer]                   |                                                            |
+| 3/3  | {doc}`lecture_6`                  | [Final Project][final]                                     | [Homework 4][hw4]                                          |
+| 3/6  | none                              | none                                                       | [Final Project][final]                                     |
+| 3/10 | none                              | [Final Project peer grading][final-peer]                   |                                                            |
 
 In general, assignments are due at the time class starts. These will all be reflected in the Assignments in [Gradescope](https://courseworks2.columbia.edu/courses/233960/external_tools/29680?display=borderless).
 
