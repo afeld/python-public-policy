@@ -96,7 +96,9 @@ The following should be true for each Assignment:
 
 - If points are deducted, explicitly state what the deductions are for.
 - If you're having trouble accessing the notebook in Google Colab, make sure the URL doesn't include an `authuser` [parameter](https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL#parameters).
+  - If you still can't access it, let the instructor know and move on to the next submission.
 - [Scoring rules](../syllabus.md#assignment-scoring)
+  - These should be reflected in the Gradescope rubric for each assignment. If they don't match, let the instructor know.
 - You are checking student submissions against the solutions. That said, student code/output doesn't need to look _exactly_ like what's in the solution, as long as they're doing what's asked for in each Step.
 When grading, points should only be deducted based on [these criteria](../syllabus.md#assignment-scoring). Please leave comments for:
   - Point deductions, explaining what it's being deducted for
@@ -105,7 +107,7 @@ When grading, points should only be deducted based on [these criteria](../syllab
   - Grant any request for 1-2 days made before the deadline; escalate others to the instructor.
   - Set the `Until` date to the original [late submission deadline](../syllabus.md#schedule) or the new due date, whichever is later.
 - Solutions folder will be shared with you from Google Drive
-  - The students don't need to match the provided solution exactly, as long as they do what the question is asking.
+  - If anything in the solutions seems out of date, let the instructor know.
 - Plotly doesn't render in Gradescope. You'll need to download the student notebook and view in Colab or [another tool](../resources.md#jupyter-outside-this-course).
 - Per Gradescope support, "Unfortunately, there isn't a way right now to assign "0" scores to all students without submissions on Gradescope. For now, the workaround would be to upload a blank/fake submission for each of the students who didn't submit anything for the assignment on Gradescope and grade those submissions with a 0 score for all questions, so that the students have a 0 on Gradescope." This is done through Manage Submissions.
 - Note that you need to both `Post Grades` and [`Publish Grades`](https://guides.gradescope.com/hc/en-us/articles/22067099093517-Reviewing-Grades#h_01HRFQT3293V5J0QA8D6ZETGVJ).
@@ -155,4 +157,7 @@ It isn't your responsibility to look for potential instances of cheating/plagiar
 
 ## [Quizzes](../quizzes.md)
 
-The autograder is unreliable; any question with free response needs to be checked.
+- Quizzes are taken and graded in CourseWorks.
+- The autograder is unreliable; any question with free response needs to be checked.
+- If a student takes the quiz on paper, the instructor will send you the scan. For those, enter the final score directly in the gradebook rather than grading question by question.
+- The solutions doc will be shared with you. It covers all of the quizzes.
