@@ -4,7 +4,8 @@ require "html-proofer"
 
 options = {
   only_4xx: true,
-  ignore_status_codes: [400, 401, 403, 405, 429],
+  # 415: some sites (e.g. literaryterms.net, data.givingtuesday.org) reject the checker's requests as bots
+  ignore_status_codes: [400, 401, 403, 405, 415, 429],
   ignore_files: [
     # don't want to bother fixing links in example projects
     %r{^_build/html/final_project/}
